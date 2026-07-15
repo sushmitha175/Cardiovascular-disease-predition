@@ -1,0 +1,355 @@
+/* ================================
+   CARDIO CARE AI - HOSPITAL THEME
+================================ */
+
+.stApp {
+    background: #F8FAFC;
+    color: #1F2937;
+    font-family: "Segoe UI", sans-serif;
+}
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #b6c2e8;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+h2, h3 {
+    color: #7b8a9e;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #a1d881;
+    color: white;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: rgb(113, 46, 46);
+}
+
+/* Cards */
+.metric-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,.15);
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+    height: 60px;
+    background: #d62828;
+    color: white;
+    font-size: 20px;
+    border-radius: 12px;
+    border: none;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background: #9d0208;
+    transform: scale(1.03);
+}
+
+/* Inputs */
+.stNumberInput,
+.stSelectbox,
+.stTextInput {
+    margin-bottom: 10px;
+}
+
+/* Success Box */
+.success-box {
+    background: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 8px solid green;
+}
+
+/* Danger Box */
+.danger-box {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 8px solid red;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: gray;
+    margin-top: 40px;
+    font-size: 14px;
+}/* ===========================================
+   CARDIO CARE AI - Minimal Beige Theme
+=========================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Main App */
+.stApp{
+    background:#F7F3EE;
+    font-family:'Poppins',sans-serif;
+    color:#3E3A39;
+}
+
+/* Remove default Streamlit header */
+header{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+/* Main Title */
+h1{
+    color:#4B4038;
+    text-align:center;
+    font-size:42px;
+    font-weight:700;
+}
+
+/* Subtitles */
+h2,h3,h4{
+    color:#5B4F47;
+}
+
+/* Paragraphs */
+p{
+    color:#5E554F;
+    font-size:16px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"]{
+    background:#EFE6DD;
+    border-right:1px solid #DDD0C3;
+}
+
+section[data-testid="stSidebar"] *{
+    color:#4E433C !important;
+}
+
+/* Labels */
+label{
+    color:#4E433C !important;
+    font-weight:600;
+}
+
+/* Text Inputs */
+.stTextInput input{
+    background:white;
+    color:#4E433C !important;
+    border:1px solid #D8C9BA;
+    border-radius:10px;
+}
+
+/* Number Inputs */
+.stNumberInput input{
+    background:white;
+    color:#4E433C !important;
+    border:1px solid #D8C9BA;
+    border-radius:10px;
+}
+
+/* Select Boxes */
+div[data-baseweb="select"]{
+    background:white;
+    border-radius:10px;
+    color:#4E433C !important;
+}
+
+div[data-baseweb="select"] *{
+    color:#4E433C !important;
+}
+
+/* Metric Cards */
+div[data-testid="metric-container"]{
+    background:white;
+    border-radius:18px;
+    padding:18px;
+    border:1px solid #E5D8CB;
+    box-shadow:0px 4px 15px rgba(0,0,0,.06);
+}
+
+/* Metric Values */
+div[data-testid="metric-container"] label{
+    color:#6B5D54 !important;
+}
+
+div[data-testid="metric-container"] div{
+    color:#3E3A39 !important;
+}
+
+/* Buttons */
+.stButton>button{
+
+    background:#B38B6D;
+
+    color:white;
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+    background:#9D765A;
+
+}
+
+/* Progress Bar */
+.stProgress>div>div{
+
+    background:#B38B6D;
+
+}
+
+/* Success Message */
+div[data-testid="stAlert"]{
+
+    border-radius:12px;
+
+}
+
+/* Tables */
+table{
+
+    border-radius:10px;
+
+}
+
+/* Expanders */
+.streamlit-expanderHeader{
+
+    color:#4E433C;
+
+}
+
+/* Markdown */
+.markdown-text-container{
+
+    color:#4E433C;
+
+}
+
+/* Cards */
+.card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    box-shadow:0px 5px 12px rgba(0,0,0,.05);
+
+    margin-bottom:20px;
+
+}
+
+/* Footer */
+
+.footer{
+
+    text-align:center;
+
+    color:#8A7D74;
+
+    margin-top:30px;
+
+}
+
+/* Radio Buttons */
+
+.stRadio{
+
+    color:#4E433C;
+
+}
+
+/* Checkboxes */
+
+.stCheckbox{
+
+    color:#4E433C;
+
+}
+
+/* Slider */
+
+.stSlider{
+
+    color:#4E433C;
+
+}
+
+/* File Uploader */
+
+.stFileUploader{
+
+    color:#4E433C;
+
+}
+
+/* Dataframe */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:12px;
+
+}
+
+/* Download Button */
+
+.stDownloadButton>button{
+
+    background:#C9A98D;
+
+    color:white;
+
+    border-radius:10px;
+
+    height:50px;
+
+}
+
+.stDownloadButton>button:hover{
+
+    background:#A98364;
+
+}
+
+/* Input Focus */
+
+input:focus{
+
+    border:1px solid #B38B6D !important;
+
+    box-shadow:0 0 6px rgba(179,139,109,.3);
+
+}
